@@ -62,3 +62,4 @@ ogImageAlt: "会場写真ではなく、淡いオリーブ色と青紫色の面�
 - [「ゆらゆら」公式サイト](https://mizukioyama.github.io/yurayura/)
 - [「ゆらゆら」公式サイト INFORMATION（次回の開催情報）](https://mizukioyama.github.io/yurayura/information.html)
 - [Mizuki Oyama ポートフォリオ](https://mizukioyama.github.io/website/)
+- [グループ展運営の進行管理テンプレート｜日程・締切・出展者を1つの表に](https://mizukioyama.booth.pm/items/9337440)（BOOTH・500円）

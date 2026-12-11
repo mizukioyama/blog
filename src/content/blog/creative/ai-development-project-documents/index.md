@@ -68,3 +68,4 @@ AIに会話の整理を頼むときは、先にこう伝えます。
 - [AIとの確認が増えすぎたとき、作業を止めないために](https://mizukioyama.github.io/blog/posts/ai-work-confirmation-boundaries/)（このブログ）
 - [AI記事制作で、下書きと公開の境界をつくる](https://mizukioyama.github.io/blog/posts/ai-article-draft-publication-workflow/)（このブログ）
 - [AIに画像を動かしてと頼んだら、横揺れだけになった](https://mizukioyama.github.io/blog/posts/ai-animation-prompt-five-conditions/)（このブログ）
+- [AIエージェント運用の司令塔テンプレ3点セット｜振り分け・報告・目的の点検](https://mizukioyama.booth.pm/items/9337377)（BOOTH・500円）

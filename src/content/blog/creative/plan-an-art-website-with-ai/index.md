@@ -50,3 +50,4 @@ AIでコードを書けるようになると、選べることは増えます。
 
 - [AIにWebサイトの修正を頼む前に、範囲を決めて確かめる](https://mizukioyama.github.io/blog/posts/review-ai-website-changes/)（このブログ）
 - [作品づくりの道具は、使う時間と端末から考える](https://mizukioyama.github.io/blog/posts/creative-tool-for-art-workflow/)（このブログ）
+- [AIエージェントにサイト改修を任せるための実務テンプレ3点セット](https://mizukioyama.booth.pm/items/9227818)（BOOTH・500円）
