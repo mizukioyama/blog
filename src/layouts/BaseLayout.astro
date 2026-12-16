@@ -27,8 +27,15 @@ const jsonLd = structuredData ? JSON.stringify(structuredData).replaceAll('<', '
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-MT4RWGKSLV');
+      gtag('config', 'G-MT4RWGKSLV', new URLSearchParams(location.search).get('traffic_type')==='internal' ? {traffic_type:'internal'} : {});
     </script>
+  <script>
+    (function(){var p=new URLSearchParams(location.search);if(p.get('traffic_type')==='internal'){gtag('set',{traffic_type:'internal'});}
+    document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;
+    if(a.href.indexOf('booth.pm')>-1){gtag('event','booth_click',{link_url:a.href});}
+    else if(a.href.indexOf('note.com')>-1){gtag('event','note_click',{link_url:a.href});}
+    else if(a.href.indexOf('mizukioyama.github.io/website')>-1){gtag('event','portfolio_click',{link_url:a.href});}});})();
+  </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f5f4ed" />
