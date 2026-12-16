@@ -56,4 +56,6 @@ Museの担当チャットが増えてきました。サイト修正、文章、�
 
 ## 関連リンク
 
+- [Museにサイト改修を任せる運用ルール｜指示テンプレ6点・検証チェックリスト・失敗9件の実物](https://note.com/merry_ruff8755/n/n21761d05d544)（note有料記事）
+- [Museに毎日の作業を任せる｜自律作業の回し方と、選定基準の実物](https://note.com/merry_ruff8755/n/n8df1c2c3ad5c)（note有料記事）
 - [AIエージェント運用の司令塔テンプレ3点セット｜振り分け・報告・目的の点検](https://mizukioyama.booth.pm/items/9337377)（BOOTH・500円）
